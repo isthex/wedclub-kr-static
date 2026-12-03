@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>종부세 고지서 조회, 안 왔을 때 홈택스 재조회와 장기보유 공제 확인</title>
+<meta name="description" content="종부세 고지서 조회가 안 됐거나 금액이 생각보다 커 보인다면, 홈택스에서 고지서를 다시 띄우고 1주택 고령자·장기보유 공제가 들어갔는지 확인한 뒤 분납 신청까지 넘어가는 순서예요.">
+<link rel="canonical" href="https://wedclub.kr/%EC%A2%85%EB%B6%80%EC%84%B8-%EA%B3%A0%EC%A7%80%EC%84%9C-%EC%A1%B0%ED%9A%8C-%EC%95%88-%EC%99%94%EC%9D%84-%EB%95%8C-%ED%99%88%ED%83%9D%EC%8A%A4-%EC%9E%AC%EC%A1%B0%ED%9A%8C%EC%99%80-%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%9C%A0-%EA%B3%B5%EC%A0%9C-%ED%99%95%EC%9D%B8/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Crect%20width%3D%27100%27%20height%3D%27100%27%20rx%3D%2718%27%20fill%3D%27%232563eb%27%2F%3E%3Ctext%20x%3D%2750%27%20y%3D%2772%27%20font-size%3D%2762%27%20text-anchor%3D%27middle%27%20fill%3D%27white%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27800%27%3EW%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="웹클럽">
+<meta property="og:title" content="종부세 고지서 조회, 안 왔을 때 홈택스 재조회와 장기보유 공제 확인">
+<meta property="og:description" content="종부세 고지서 조회가 안 됐거나 금액이 생각보다 커 보인다면, 홈택스에서 고지서를 다시 띄우고 1주택 고령자·장기보유 공제가 들어갔는지 확인한 뒤 분납 신청까지 넘어가는 순서예요.">
+<meta property="og:url" content="https://wedclub.kr/%EC%A2%85%EB%B6%80%EC%84%B8-%EA%B3%A0%EC%A7%80%EC%84%9C-%EC%A1%B0%ED%9A%8C-%EC%95%88-%EC%99%94%EC%9D%84-%EB%95%8C-%ED%99%88%ED%83%9D%EC%8A%A4-%EC%9E%AC%EC%A1%B0%ED%9A%8C%EC%99%80-%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%9C%A0-%EA%B3%B5%EC%A0%9C-%ED%99%95%EC%9D%B8/">
+<meta property="og:image" content="https://wedclub.kr/%EC%A2%85%EB%B6%80%EC%84%B8-%EA%B3%A0%EC%A7%80%EC%84%9C-%EC%A1%B0%ED%9A%8C-%EC%95%88-%EC%99%94%EC%9D%84-%EB%95%8C-%ED%99%88%ED%83%9D%EC%8A%A4-%EC%9E%AC%EC%A1%B0%ED%9A%8C%EC%99%80-%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%9C%A0-%EA%B3%B5%EC%A0%9C-%ED%99%95%EC%9D%B8/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-03T17:09:55+00:00">
+<link rel="alternate" type="application/rss+xml" href="https://wedclub.kr/feed.xml" title="웹클럽">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "종부세 고지서 조회, 안 왔을 때 홈택스 재조회와 장기보유 공제 확인", "description": "종부세 고지서 조회가 안 됐거나 금액이 생각보다 커 보인다면, 홈택스에서 고지서를 다시 띄우고 1주택 고령자·장기보유 공제가 들어갔는지 확인한 뒤 분납 신청까지 넘어가는 순서예요.", "url": "https://wedclub.kr/%EC%A2%85%EB%B6%80%EC%84%B8-%EA%B3%A0%EC%A7%80%EC%84%9C-%EC%A1%B0%ED%9A%8C-%EC%95%88-%EC%99%94%EC%9D%84-%EB%95%8C-%ED%99%88%ED%83%9D%EC%8A%A4-%EC%9E%AC%EC%A1%B0%ED%9A%8C%EC%99%80-%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%9C%A0-%EA%B3%B5%EC%A0%9C-%ED%99%95%EC%9D%B8/", "mainEntityOfPage": "https://wedclub.kr/%EC%A2%85%EB%B6%80%EC%84%B8-%EA%B3%A0%EC%A7%80%EC%84%9C-%EC%A1%B0%ED%9A%8C-%EC%95%88-%EC%99%94%EC%9D%84-%EB%95%8C-%ED%99%88%ED%83%9D%EC%8A%A4-%EC%9E%AC%EC%A1%B0%ED%9A%8C%EC%99%80-%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%9C%A0-%EA%B3%B5%EC%A0%9C-%ED%99%95%EC%9D%B8/", "datePublished": "2026-12-03T17:09:55+00:00", "dateModified": "2026-12-03T17:09:55+00:00", "image": ["https://wedclub.kr/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/img1.jpg"], "inLanguage": "ko-KR", "author": {"@type": "Person", "name": "웹클럽"}, "publisher": {"@type": "Organization", "name": "웹클럽", "url": "https://wedclub.kr/"}, "keywords": "종부세 고지서 조회, 종부세 장기보유 공제, 홈택스 종부세 조회, 종부세 고지서 안 왔을 때, 종부세 납부기간"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "웹클럽", "item": "https://wedclub.kr/"}, {"@type": "ListItem", "position": 2, "name": "종부세 고지서 조회, 안 왔을 때 홈택스 재조회와 장기보유 공제 확인", "item": "https://wedclub.kr/%EC%A2%85%EB%B6%80%EC%84%B8-%EA%B3%A0%EC%A7%80%EC%84%9C-%EC%A1%B0%ED%9A%8C-%EC%95%88-%EC%99%94%EC%9D%84-%EB%95%8C-%ED%99%88%ED%83%9D%EC%8A%A4-%EC%9E%AC%EC%A1%B0%ED%9A%8C%EC%99%80-%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%9C%A0-%EA%B3%B5%EC%A0%9C-%ED%99%95%EC%9D%B8/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "종부세 고지서 조회를 아직 못 봤는데 그래도 납부해야 하나요", "acceptedAnswer": {"@type": "Answer", "text": "종이 고지서가 늦게 도착해도 홈택스에 조회되는 금액이 납부할 세액이에요. 12월 15일이 지나면 납부불성실 가산세가 붙을 수 있으니, 종부세 고지서 조회로 금액을 먼저 확인하고 납부하는 걸 권해요."}}, {"@type": "Question", "name": "홈택스 종부세 조회 화면에 공제가 0으로 나오면 어디를 보나요", "acceptedAnswer": {"@type": "Answer", "text": "1주택 여부, 부부 공동명의 특례 신청, 재건축·상속으로 인한 보유기간 특례 세 가지 중 어떤 요건이 어긋났는지 확인합니다. 보유기간 계산 특례와 공동명의 1주택 특례는 홈택스에서 별도로 신청해야 공제가 반영돼요."}}, {"@type": "Question", "name": "종부세 납부유예 조건과 종부세 납부유예 서류는 어떻게 되나요", "acceptedAnswer": {"@type": "Answer", "text": "1세대 1주택자에, 과세기준일 60세 이상이거나 5년 이상 보유 같은 요건이 필요하고, 납세담보도 걸려 있어야 합니다. 서류는 신청서와 납세담보 제공 관련 서류가 기본이라, 세부 요건은 국세청 2026년 종합부동산세 안내에서 확인하세요."}}, {"@type": "Question", "name": "손택스로 종부세 분납 신청까지 할 수 있나요", "acceptedAnswer": {"@type": "Answer", "text": "손택스는 조회·납부 중심이어서, 정기고지분 분납 신청은 PC 홈택스 가이드맵 메뉴에서 처리하는 편이 안정적이에요. 모바일에선 금액을 확인하고, 분납은 PC로 들어갑니다."}}, {"@type": "Question", "name": "고지서 금액이 예상보다 큰데 어디부터 보면 되나요", "acceptedAnswer": {"@type": "Answer", "text": "세무 업무 가이드맵의 종부세 계산 내역 조회에서 과세표준·공정시장가액비율·세율·공제액을 한 줄씩 비교해요. 공제액이 작으면 보유기간·연령 기준일(6월 1일)이 어긋나거나, 공동명의 특례를 넣지 않은 경우가 많아요."}}, {"@type": "Question", "name": "종부세 고지서 출력이 안 되고 오류가 나면요", "acceptedAnswer": {"@type": "Answer", "text": "홈택스 로그인 인증서 만료, 브라우저 팝업 차단, PDF 뷰어 설정이 원인일 때가 많아요. 다른 브라우저로 종부세 고지서 조회를 다시 시도해 보세요. 그래도 해결이 안 된다면 국세상담센터에 직접 문의하는 게 빠릅니다."}}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5883889828782515" crossorigin="anonymous"></script>
+<style>
+:root{--brand:#2563eb;--dark:#1d4ed8;--light:#dbeafe;--bg:#f5f8ff;--text:#101c33;--muted:#5b6b8c;--border:#c9dcf8;--shadow:0 12px 35px rgba(37,99,235,.10)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:17.5px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--dark)}
+.main-header{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;padding:26px 18px 30px}
+.header-inner,.head-title,.layout-container{max-width:640px;margin-left:auto;margin-right:auto}
+.brand{display:inline-block;color:#dbeafe;font-size:14px;font-weight:800;text-decoration:none;letter-spacing:-.01em;margin-bottom:12px}
+.head-title{font-size:26px;line-height:1.4;margin:0 0 12px;font-weight:900;letter-spacing:-.03em}
+.head-hook{margin:0;font-size:17px;line-height:1.65;color:#eef4ff;font-weight:600}
+.layout-container{display:block;padding:10px 18px 64px}
+.native-ad{margin:30px auto;text-align:center}
+.native-ad .adsbygoogle{display:block;min-height:100px}
+.native-ad-tag{display:none}
+.quick-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 22px}
+.qf{background:#fff;border:1px solid var(--border);border-radius:14px;padding:14px 12px 12px;display:flex;flex-direction:column;gap:4px;min-width:0;box-shadow:0 4px 14px rgba(37,99,235,.06)}
+.qf-l{font-size:13.5px;color:var(--muted);font-weight:700;line-height:1.4}
+.qf-v{font-size:21px;color:var(--dark);font-weight:900;line-height:1.3;letter-spacing:-.02em}
+.qf-n{font-size:12.5px;color:var(--muted);line-height:1.4}
+.answer p{margin:0 0 14px;font-size:18px;line-height:1.85;font-weight:600}
+.key-note{margin:0 0 22px;padding:10px 14px;border-left:3px solid var(--brand);background:#eef4ff;border-radius:8px;font-size:15.5px;color:#1e3a8a;line-height:1.6}
+.byline{font-size:14px;color:var(--muted);margin:6px 2px 22px}
+.byline b{color:var(--text)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.toc a{font-size:14px;line-height:1.5;text-decoration:none;background:#fff;border:1px solid var(--border);color:var(--dark);padding:7px 13px;border-radius:999px;font-weight:700}
+.post-body{font-size:17.5px}
+.post-body p{margin:0 0 22px}
+.sec{margin:12px 0 10px}
+.post-body h2{font-size:23px;line-height:1.45;margin:52px 0 18px;padding-left:13px;border-left:4px solid var(--brand);font-weight:900;letter-spacing:-.02em;scroll-margin-top:12px}
+.post-body h3{font-size:19.5px;line-height:1.5;margin:34px 0 12px;color:var(--dark)}
+.post-body ul,.post-body ol{padding-left:22px;margin:0 0 22px}
+.post-body li{margin:8px 0}
+.post-fig{margin:24px 0 26px}
+.post-fig img{width:100%;height:auto;border-radius:14px;display:block;background:#e5edff}
+.post-body table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:15.5px;line-height:1.6;margin:0}
+.tbl-wrap{overflow-x:auto;margin:22px 0 26px;border-radius:12px;box-shadow:0 1px 3px rgba(16,28,51,.06)}
+.post-body caption{caption-side:top;text-align:left;font-size:14.5px;font-weight:800;color:var(--muted);padding:0 2px 10px;background:var(--bg)}
+.post-body th,.post-body td{padding:12px 12px;border-bottom:1px solid #e6eefc;text-align:left;vertical-align:top}
+.post-body th{background:var(--light);color:#1e3a8a;font-weight:800}
+.example{background:#eff6ff;border:1px solid var(--border);border-radius:14px;padding:16px 18px 2px;margin:26px 0}
+.opinion{background:#fff;border-left:4px solid var(--brand);border-radius:10px;padding:16px 18px 2px;margin:28px 0;box-shadow:0 1px 3px rgba(16,28,51,.05)}
+.cards{margin:48px 0 12px}
+.cards-t,.faq h2{font-size:22px;font-weight:900;margin:0 0 16px;letter-spacing:-.02em;line-height:1.45}
+.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.link-card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px 16px 16px;text-decoration:none;color:var(--text);box-shadow:var(--shadow);min-width:0}
+.link-card:hover{border-color:var(--brand)}
+.lc-kind{font-size:12.5px;font-weight:800;color:var(--muted)}
+.link-card.tool .lc-kind{color:var(--brand)}
+.lc-hook{font-size:17px;line-height:1.5;font-weight:800}
+.lc-title{font-size:14px;line-height:1.5;color:var(--dark);font-weight:700}
+.faq{margin:48px 0 12px}
+.qa{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:12px 0}
+.qa summary{font-weight:800;cursor:pointer;font-size:17px;line-height:1.55}
+.qa p{margin:12px 0 4px;font-size:17px;line-height:1.8}
+.author-box{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:34px 0 0;font-size:15px;color:var(--muted)}
+.author-box b{color:var(--text);font-size:15.5px}
+.author-box p{margin:6px 0 0}
+.kko-cta{display:block;margin:34px 0 10px;padding:24px 20px 22px;background:#FFFCEB;border:1px solid #F2E3A0;border-radius:18px;color:#1A2233!important;text-decoration:none!important;box-shadow:0 10px 26px rgba(120,95,0,.07)}
+.kko-badge{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:#FEE500;color:#2B1A16;font-size:12px;font-weight:800}
+.kko-badge i{width:6px;height:6px;border-radius:50%;background:#2B1A16;display:inline-block}
+.kko-head{display:block;margin:14px 0 8px;font-size:19px;font-weight:900;letter-spacing:-.03em;line-height:1.45}
+.kko-sub{display:block;font-size:15px;line-height:1.75;color:#5A6579}
+.kko-chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.kko-chips span{padding:4px 11px;border-radius:999px;background:#fff;color:#6B5A00;border:1px solid #EFE2A2;font-size:12px;font-weight:700}
+.kko-btn{display:block;padding:15px;border-radius:12px;background:#FEE500;color:#2B1A16;font-size:16px;font-weight:900;text-align:center}
+.site-foot{text-align:center;font-size:14px;color:var(--muted);padding:24px 16px 44px}
+.site-foot a{color:var(--muted)}
+@media(max-width:560px){
+ body{font-size:17.5px}
+ .layout-container{padding:8px 16px 52px}
+ .head-title{font-size:23.5px}
+ .quick-facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .qf{padding:12px 10px 10px}
+ .qf-l{font-size:12.5px}
+ .qf-v{font-size:18px}
+ .card-grid{grid-template-columns:1fr}
+ .post-body h2{font-size:21.5px;margin-top:46px}
+ .post-body h3{font-size:18.5px}
+}
+
+.cn{margin:26px 0 8px;background:#111317;border-radius:16px;padding:12px 12px 14px;color:#fff}
+.cn-top{display:flex;align-items:center;justify-content:space-between;margin:2px 4px 10px}
+.cn-t{font-size:15.5px;font-weight:900;letter-spacing:-.02em;color:#fff}
+.cn-pg{font-size:13.5px;color:#a9b0bd;font-weight:700}
+.cn-pg i{font-style:normal;color:#fff}
+.cn-wrap{position:relative}
+.cn-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-radius:10px;overscroll-behavior-x:contain;outline:0}
+.cn-track::-webkit-scrollbar{display:none}
+.cn-s{flex:0 0 100%;margin:0;scroll-snap-align:start;scroll-snap-stop:always}
+.cn-s img{display:block;width:100%;height:auto;aspect-ratio:4/5}
+.cn-nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.88);color:#111;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.cn-prev{left:10px}.cn-next{right:10px}
+.cn-dots{display:flex;justify-content:center;gap:6px;margin:12px 0 2px}
+.cn-dots i{width:7px;height:7px;border-radius:50%;background:#4a505c;cursor:pointer}
+.cn-dots i.on{background:#FFD43B;width:18px;border-radius:4px}
+.cn-act{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.cn-act a,.cn-act button{display:flex;align-items:center;justify-content:center;gap:6px;padding:13px 8px;border-radius:11px;font:inherit;font-weight:900;font-size:15.5px;text-decoration:none;cursor:pointer;border:0;line-height:1.3}
+.cn-dl{background:#FFD43B;color:#111!important}
+.cn-share{background:#2a2f38;color:#fff}
+@media(hover:none){.cn-nav{display:none}}
+</style>
+</head>
+<body>
+<header class="main-header">
+  <div class="header-inner">
+    <a class="brand" href="/">웹클럽</a>
+    <h1 class="head-title">종부세 고지서 조회, 안 왔을 때 홈택스 재조회와 장기보유 공제 확인</h1>
+    <p class="head-hook">고지서가 안 왔거나 금액이 생각보다 크지는 않던가요?</p>
+  </div>
+</header>
+<main class="layout-container">
+<div class="native-ad"><span class="native-ad-tag">광고</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5883889828782515" data-ad-slot="6656858050" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<div class="quick-facts"><div class="qf"><span class="qf-l">납부기한</span><b class="qf-v">12월 15일</b><span class="qf-n">분납 신청도 이날까지</span></div><div class="qf"><span class="qf-l">공제 합산</span><b class="qf-v">최대 80%</b><span class="qf-n">고령자+장기보유 합계</span></div><div class="qf"><span class="qf-l">분납 기준</span><b class="qf-v">300만원 초과</b><span class="qf-n">농특세 포함 금액</span></div></div><div class="answer"><p>종부세 고지서 조회는 홈택스 로그인 후 '납부·고지·환급 → 납부할 세액 조회 납부'에서 바로 됩니다. 2026년 고지서는 11월 24일부터 순차 발송됐고, 납부기한은 12월 15일이에요. 1주택 고령자·장기보유 세액공제가 제대로 들어갔는지는 홈택스 하단 '세무 업무 가이드맵 → 종합부동산세 → 과세물건 및 세액 상세내역 조회'에서 같은 화면으로 확인해요.</p></div><p class="key-note">6월 1일 기준 60세 이상·5년 이상 보유여야 공제가 들어가요.</p>
+<div class="byline">글 · <b>웹클럽</b><span class="date"> · 2026-12-03</span></div>
+<nav class="toc" aria-label="이 글에서 볼 것"><a href="#종부세-고지서-조회가-안-될-때-어디부터-볼까요">종부세 고지서 조회가 안 될 때 어디부터 볼까요</a><a href="#홈택스-종부세-조회-순서는-이렇게">홈택스 종부세 조회 순서는 이렇게</a><a href="#1주택-고령자-장기보유-공제가-들어갔는지-어떻게-확인하나요">1주택 고령자·장기보유 공제가 들어갔는지 어떻게 확인하나요</a><a href="#분납-신청과-종부세-납부기간">분납 신청과 종부세 납부기간</a><a href="#고지-금액이-다르거나-합산배제-특례를-놓쳤을-때">고지 금액이 다르거나 합산배제·특례를 놓쳤을 때</a></nav>
+<section class="cn" aria-label="카드뉴스"><div class="cn-top"><b class="cn-t">카드뉴스로 먼저 보기</b><span class="cn-pg"><i>1</i> / 6</span></div><div class="cn-wrap"><div class="cn-track" tabindex="0"><figure class="cn-s"><img src="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/card-01.jpg" alt="카드뉴스 1장 — 종부세 고지서 안 오면 어디서?" width="1080" height="1350"></figure><figure class="cn-s"><img src="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/card-02.jpg" alt="카드뉴스 2장 — 홈택스에서 바로 뜹니다" width="1080" height="1350" loading="lazy"></figure><figure class="cn-s"><img src="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/card-03.jpg" alt="카드뉴스 3장 — 공제 들어갔나 같이 보기" width="1080" height="1350" loading="lazy"></figure><figure class="cn-s"><img src="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/card-04.jpg" alt="카드뉴스 4장 — 금액 크면 나눠 낼 수 있어요" width="1080" height="1350" loading="lazy"></figure><figure class="cn-s"><img src="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/card-05.jpg" alt="카드뉴스 5장 — 종부세 12월 네 가지 짚기" width="1080" height="1350" loading="lazy"></figure><figure class="cn-s"><img src="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/card-06.jpg" alt="카드뉴스 6장 — 놓친 내 돈 소식, 카톡으로 받아 보세요" width="1080" height="1350" loading="lazy"></figure></div><button type="button" class="cn-nav cn-prev" aria-label="이전 카드">‹</button><button type="button" class="cn-nav cn-next" aria-label="다음 카드">›</button></div><div class="cn-dots"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cn-act"><a class="cn-dl" href="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/cardnews.zip" download="숨은돈알리미_카드뉴스_종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인.zip">⬇ 전체 다운로드 (6장)</a><button type="button" class="cn-share" data-url="https://wedclub.kr/%EC%A2%85%EB%B6%80%EC%84%B8-%EA%B3%A0%EC%A7%80%EC%84%9C-%EC%A1%B0%ED%9A%8C-%EC%95%88-%EC%99%94%EC%9D%84-%EB%95%8C-%ED%99%88%ED%83%9D%EC%8A%A4-%EC%9E%AC%EC%A1%B0%ED%9A%8C%EC%99%80-%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%9C%A0-%EA%B3%B5%EC%A0%9C-%ED%99%95%EC%9D%B8/" data-title="종부세 고지서 조회, 안 왔을 때 홈택스 재조회와 장기보유 공제 확인">↗ 공유하기</button></div></section><script>(()=>{const r=document.currentScript.previousElementSibling,t=r.querySelector('.cn-track'),s=[...t.children],
+d=[...r.querySelectorAll('.cn-dots i')],pg=r.querySelector('.cn-pg i'),sh=r.querySelector('.cn-share');let n=0;
+const set=k=>{n=k;pg.textContent=k+1;d.forEach((x,i)=>x.classList.toggle('on',i===k));};
+const go=k=>t.scrollTo({left:s[Math.max(0,Math.min(s.length-1,k))].offsetLeft-t.offsetLeft,behavior:'smooth'});
+t.addEventListener('scroll',()=>{const k=Math.round(t.scrollLeft/t.clientWidth);if(k!==n)set(k);},{passive:true});
+r.querySelector('.cn-prev').onclick=()=>go(n-1);r.querySelector('.cn-next').onclick=()=>go(n+1);
+d.forEach((x,i)=>x.onclick=()=>go(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(n+1);if(e.key==='ArrowLeft')go(n-1);});
+const mob=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent),url=sh.dataset.url,ttl=sh.dataset.title,lb=sh.textContent;
+const done=m=>{sh.textContent=m;setTimeout(()=>sh.textContent=lb,1800);};
+sh.onclick=async()=>{if(mob&&navigator.share){try{await navigator.share({title:ttl,text:ttl,url});}catch(e){}return;}
+try{await navigator.clipboard.writeText(url);done('주소 복사됨');}catch(e){prompt('이 주소를 복사해 주세요',url);}};set(0);})();</script>
+<article class="post-body">
+
+
+<p>종부세 고지서 안 왔을 때는 등기 우편이 늦게 오는 중이거나, 주소지가 이전 집으로 남아 있을 때가 많거든요. 그래서 창구 가기 전에 홈택스에서 본인 고지서부터 열어 보는 편이 빠른데요, '올해는 공제가 왜 이렇게 적게 들어갔지' 싶은 금액이 뜨신 적 있으신가요?</p>
+
+
+<section class="sec"><h2 id="종부세-고지서-조회가-안-될-때-어디부터-볼까요">종부세 고지서 조회가 안 될 때 어디부터 볼까요</h2><figure class="post-fig"><img src="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/img1.jpg" alt="아파트 1층 공동 우편함 앞에서 종부세 고지서 조회 전에 등기 우편이 왔는지 살피는 모습" width="1200" height="675"></figure>
+<p>종이 고지서가 없더라도 홈택스에서 본인 고지서가 생성됐는지부터 봐요. 종부세 고지서 발송 시기는 매년 11월 하순이고, 2026년은 11월 24일부터 순차 발송입니다. 지역에 따라 12월 초까지 등기가 도착할 수 있어서, 집에 종이 고지서가 안 보인다고 바로 재발급받으러 가지 않아도 괜찮아요.</p>
+
+<p>홈택스에 조회되는 금액이 종이 우편과 상관없이 실제 납부할 세액이에요. 종부세 고지서 안 왔을 때는 로그인 한 번이면 과세물건·과세표준·공제액까지 같이 뜹니다. 주소 변경이 늦었다면 홈택스 '마이홈택스 → 내 정보 관리'에서 주소부터 고치고 다시 조회해요.</p>
+
+<p>확인 포인트. 등기가 늦는 상황인지, 주소지 변경이 안 된 상황인지 홈택스에서 먼저 나눠 봐요.</p>
+
+</section>
+<section class="sec"><h2 id="홈택스-종부세-조회-순서는-이렇게">홈택스 종부세 조회 순서는 이렇게</h2>
+<p>홈택스 종부세 조회는 로그인 후 상단 '납부·고지·환급 → 납부할 세액 조회 납부'로 들어가요. 종합부동산세 항목에 2026년 정기고지가 떠 있으면 종부세 고지서 출력도 그대로 됩니다. PDF로 저장해 두면 종이 고지서 없이도 은행·관공서에서 제시할 수 있어요.</p>
+
+<p>계산 근거까지 보고 싶다면 메인 화면 아래쪽 '세무 업무 가이드맵(Map) → 종합부동산세 → 과세물건 및 세액 상세내역 조회'로 들어가요. 종부세 과세물건 조회와 종부세 계산 내역 조회를 한 화면에서 같이 볼 수 있어요.</p>
+
+<p>손택스 종부세 조회도 같은 구조예요. 손택스 앱 → 납부·고지 → 납부할 세액에서 금액만 볼 땐 편한데, 상세내역이나 분납 신청 같은 업무는 PC 홈택스가 아직 안정적입니다.</p>
+
+<p>확인 포인트. 금액만 급히 볼 땐 손택스, 공제·명세·신청까지 보려면 PC 홈택스로 들어가요.</p>
+
+</section>
+<div class="native-ad"><span class="native-ad-tag">광고</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5883889828782515" data-ad-slot="6656858050" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<section class="sec"><h2 id="1주택-고령자-장기보유-공제가-들어갔는지-어떻게-확인하나요">1주택 고령자·장기보유 공제가 들어갔는지 어떻게 확인하나요</h2>
+<p>종부세 장기보유 공제 확인방법은 홈택스 '과세물건 및 세액 상세내역 조회' 화면에서 공제란 숫자를 보는 거예요. 0이 아니면 반영된 상태고, 0으로 떠 있으면 요건을 다시 살펴봐요. 종부세 장기보유 공제 대상은 과세기준일인 6월 1일 현재 그 집을 5년 이상 보유한 1세대 1주택자, 고령자 공제는 같은 날 기준 60세 이상이에요.</p>
+
+<p>공제율은 보유기간·연령 두 가지로 나뉘어요. 아래 표에서 각각의 비율을 확인해 보세요.</p>
+
+<div class="tbl-wrap"><table>
+<caption>2026년 1세대 1주택자 종부세 공제율</caption>
+<thead>
+<tr><th>구분</th><th>적용 요건</th><th>공제율</th></tr>
+</thead>
+<tbody>
+<tr><td rowspan="3">고령자 공제</td><td>60세 이상 ~ 65세 미만</td><td>20%</td></tr>
+<tr><td>65세 이상 ~ 70세 미만</td><td>30%</td></tr>
+<tr><td>70세 이상</td><td>40%</td></tr>
+<tr><td rowspan="3">장기보유 공제</td><td>5년 이상 ~ 10년 미만</td><td>20%</td></tr>
+<tr><td>10년 이상 ~ 15년 미만</td><td>40%</td></tr>
+<tr><td>15년 이상</td><td>50%</td></tr>
+<tr><td colspan="2">합산 한도</td><td>최대 80%</td></tr>
+</tbody>
+</table></div>
+
+<p>공동명의 상태에서 공제가 0으로 나오면, 부부 공동명의 1주택 특례가 신청돼 있지 않은 상태일 수 있습니다. 2026년부터는 지분율과 관계없이 두 분 중에서 납세의무자를 선택할 수 있어요. 정확한 요건은 국세청 2026년 종합부동산세 안내에서 확인하세요.</p>
+
+<div class="example"><p><b>예를 들어</b> 2008년 6월에 서울 아파트를 사서 지금까지 한 채만 가지고 있는 68세 1주택자라면, 보유기간 18년에 대한 장기보유 공제 50%와 고령자 공제 30%가 더해져요. 합산 한도 80%까지 꽉 차는 사례예요(가정 상황이에요).</p></div>
+
+<p>확인 포인트. 공제율이 생각과 다르면 1주택 여부·보유기간·기준일부터 다시 살펴요.</p>
+
+</section>
+<section class="sec"><h2 id="분납-신청과-종부세-납부기간">분납 신청과 종부세 납부기간</h2>
+<p>종부세 납부기간은 2026년 12월 15일까지예요. 농어촌특별세를 포함해 납부할 세액이 300만 원을 넘으면 종부세 분납 신청으로 나눠 낼 수 있고, 이자상당가산액은 없어요. 분납기한은 2027년 6월 15일까지입니다.</p>
+
+<p>금액대별 분납 가능 금액은 이렇게 나뉘어요.</p>
+
+<ul>
+<li>300만 원 초과 ~ 600만 원 이하: 납부할 세액에서 300만 원을 뺀 금액까지</li>
+<li>600만 원 초과: 납부할 세액의 50% 이하까지</li>
+</ul>
+
+<p>신청은 홈택스 하단 '세무 업무 가이드맵 → 종합부동산세 → 정기고지분 분납신청'에서 12월 15일까지 해요. 같은 날이 납부기한이면서 분납 신청 마감일이라, 하루를 놓치면 분납 자체가 어려워집니다.</p>
+
+<div class="opinion"><p><b>웹클럽의 생각</b> 금액에 놀라기 쉬운 때라, 고지서를 처음 열어 본 날 바로 분납 신청까지 걸어 두는 쪽을 권해요. 공제 확인은 나중에 해도 금액에는 영향이 없지만, 분납은 12월 15일이 지나면 되돌리기 어렵거든요. 반대로 한 번에 낼 여력이 있다면 굳이 분납을 걸 필요는 없다고 봐요.</p></div>
+
+<p>확인 포인트. 300만 원 초과면 분납 가능, 신청 마감도 12월 15일.</p>
+
+</section>
+<div class="native-ad"><span class="native-ad-tag">광고</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5883889828782515" data-ad-slot="6656858050" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<section class="sec"><h2 id="고지-금액이-다르거나-합산배제-특례를-놓쳤을-때">고지 금액이 다르거나 합산배제·특례를 놓쳤을 때</h2><figure class="post-fig"><img src="/종부세-고지서-조회-안-왔을-때-홈택스-재조회와-장기보유-공제-확인/img2.jpg" alt="관할 세무서 입구 앞에서 고지 내용이 맞는지 문의하러 들어가기 직전의 모습" width="1200" height="675" loading="lazy"></figure>
+<p>정기고지분이 사실과 다르면, 법에 맞게 다시 신고·납부할 때 당초 고지세액이 자동 취소돼요. 다만 법적 요건에 맞지 않는 자진신고에는 가산세가 따라붙을 수 있어서, 종부세 고지서 조회로 과세물건·금액을 정확히 확인한 뒤 움직이는 편이 안전해요.</p>
+
+<p>9월 16일부터 30일 사이에 합산배제·특례 신청을 못 했어도, 12월 1일부터 15일까지 추가 신고·신청이 가능합니다. 재건축·재개발로 다시 지은 주택이나 배우자로부터 상속받은 주택은 보유기간이 자동으로 이어지지 않거든요. 이 경우 핵심은 '보유기간 계산 특례' 신청이에요.</p>
+
+<p>확인 포인트. 금액이 다르면 바로잡고, 놓친 특례는 12월 15일까지 추가로 넣어요.</p>
+
+</section>
+</article>
+<section class="cards nk-rel" aria-label="이어서 보기"><h2 class="cards-t">내 상황에 맞춰 이어서 보기</h2><div class="card-grid"><a class="link-card" href="/연말정산-간소화-서비스-1월-개통-전-연말정산-준비-미리-챙길-서류는/"><span class="lc-kind">같이 읽기</span><strong class="lc-hook">1월 개통 전 연말정산 서류 미리 모아둬야 한다면 → 준비할 서류 안내</strong><span class="lc-title">연말정산 간소화 서비스 1월 개통 전 연말정산 준비, 미리 챙길 서류는 →</span></a><a class="link-card" href="/종합소득세-세액공제-항목-공제-항목-한도-조건/"><span class="lc-kind">같이 읽기</span><strong class="lc-hook">받을 수 있는 세액공제가 궁금하다면 → 종합소득세 항목·한도 보기</strong><span class="lc-title">종합소득세 세액공제 항목 공제 항목 한도 조건 →</span></a><a class="link-card" href="/공무원연금-연말정산-공제방법-보험료-공제-부양가/"><span class="lc-kind">같이 읽기</span><strong class="lc-hook">가족 중 공무원연금 수급자가 있다면 → 연말정산 공제 방법 보기</strong><span class="lc-title">공무원연금 연말정산 공제방법 보험료 공제 부양가족 공제 세액공제 →</span></a></div></section>
+<section class="faq"><h2 id="faq">자주 묻는 질문</h2><details class="qa" open><summary>종부세 고지서 조회를 아직 못 봤는데 그래도 납부해야 하나요</summary><p>종이 고지서가 늦게 도착해도 홈택스에 조회되는 금액이 납부할 세액이에요. 12월 15일이 지나면 납부불성실 가산세가 붙을 수 있으니, 종부세 고지서 조회로 금액을 먼저 확인하고 납부하는 걸 권해요.</p></details><details class="qa"><summary>홈택스 종부세 조회 화면에 공제가 0으로 나오면 어디를 보나요</summary><p>1주택 여부, 부부 공동명의 특례 신청, 재건축·상속으로 인한 보유기간 특례 세 가지 중 어떤 요건이 어긋났는지 확인합니다. 보유기간 계산 특례와 공동명의 1주택 특례는 홈택스에서 별도로 신청해야 공제가 반영돼요.</p></details><details class="qa"><summary>종부세 납부유예 조건과 종부세 납부유예 서류는 어떻게 되나요</summary><p>1세대 1주택자에, 과세기준일 60세 이상이거나 5년 이상 보유 같은 요건이 필요하고, 납세담보도 걸려 있어야 합니다. 서류는 신청서와 납세담보 제공 관련 서류가 기본이라, 세부 요건은 국세청 2026년 종합부동산세 안내에서 확인하세요.</p></details><details class="qa"><summary>손택스로 종부세 분납 신청까지 할 수 있나요</summary><p>손택스는 조회·납부 중심이어서, 정기고지분 분납 신청은 PC 홈택스 가이드맵 메뉴에서 처리하는 편이 안정적이에요. 모바일에선 금액을 확인하고, 분납은 PC로 들어갑니다.</p></details><details class="qa"><summary>고지서 금액이 예상보다 큰데 어디부터 보면 되나요</summary><p>세무 업무 가이드맵의 종부세 계산 내역 조회에서 과세표준·공정시장가액비율·세율·공제액을 한 줄씩 비교해요. 공제액이 작으면 보유기간·연령 기준일(6월 1일)이 어긋나거나, 공동명의 특례를 넣지 않은 경우가 많아요.</p></details><details class="qa"><summary>종부세 고지서 출력이 안 되고 오류가 나면요</summary><p>홈택스 로그인 인증서 만료, 브라우저 팝업 차단, PDF 뷰어 설정이 원인일 때가 많아요. 다른 브라우저로 종부세 고지서 조회를 다시 시도해 보세요. 그래도 해결이 안 된다면 국세상담센터에 직접 문의하는 게 빠릅니다.</p></details></section>
+<div class="native-ad"><span class="native-ad-tag">광고</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5883889828782515" data-ad-slot="6656858050" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<section class="author-box"><b>글 · 웹클럽</b><p>기준은 바뀔 수 있어요. 신청 전에는 해당 기관 안내를 한 번 더 확인해 주세요.</p></section>
+<a class="kko-cta" href="https://pf.kakao.com/_tJpjX/friend" target="_blank" rel="noopener" data-kko="post"><span class="kko-badge"><i></i>카카오톡 채널 · 숨은돈 알리미</span><strong class="kko-head">신청 안 하면 사라지는 돈, 먼저 알려드려요</strong><span class="kko-sub">환급금 · 지원금 · 장려금 · 휴면예금처럼 놓치기 쉬운 돈만 골라 카톡으로 알려드려요.</span><span class="kko-chips"><span>무료</span><span>1초면 추가</span><span>언제든 차단</span></span><span class="kko-btn">채널 추가하고 알림 받기 →</span></a>
+</main>
+<footer class="site-foot"><a href="/">웹클럽 홈</a> · <a href="/feed.xml">RSS</a> · <a href="/sitemap.xml">사이트맵</a></footer>
+<script src="https://isthex.github.io/00_controltower/ads/ad-loader.js"></script>
+</body>
+</html>
